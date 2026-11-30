@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 session_start(); // Wajib ada di paling atas untuk baca session login
 ?>
 
@@ -15,8 +15,8 @@ session_start(); // Wajib ada di paling atas untuk baca session login
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="BullsFitness">
     <link rel="apple-touch-icon" href="img/icon-192.png">
-        <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mobile.css">
+        <link rel="stylesheet" href="style.css?v=3.0">
+    <link rel="stylesheet" href="mobile.css?v=3.0">
 </head>
 <body>
     <header>
@@ -112,3 +112,4 @@ session_start(); // Wajib ada di paling atas untuk baca session login
     <script src="pwa.js"></script>
 </body>
 </html>
+

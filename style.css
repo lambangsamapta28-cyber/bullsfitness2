@@ -103,30 +103,30 @@ h3 {
     padding-bottom: 5px;
 }
 
-.section-below-video {
-    position: absolute; 
-    bottom: 0; 
-    left: 0;
-    top: 200px;
-    width: 100%;
-    background-color: #000; 
-    padding: 40px 20px; 
-    color: #fff; 
-    min-height: 1000px; 
-    box-sizing: border-box; 
-
-}
-
-.section-below-video h3 {
-    font-size: 3rem;
-    margin-bottom: 10px;
-}
+/* .section-below-video { */
+/*     position: absolute;  */
+/*     bottom: 0;  */
+/*     left: 0; */
+/*     top: 200px; */
+/*     width: 100%; */
+/*     background-color: #000;  */
+/*     padding: 40px 20px;  */
+/*     color: #fff;  */
+/*     min-height: 1000px;  */
+/*     box-sizing: border-box;  */
+/*  */
+/* } */
+/*  */
+/* .section-below-video h3 { */
+/*     font-size: 3rem; */
+/*     margin-bottom: 10px; */
+/* } */
 
 /* Hero Section (Khusus index.html) */
 .hero {
     text-align: center;
     background: url('');
-    padding: 140px 20px 200px 20px;
+    padding: 80px 20px 140px 20px;
     border-radius:60px;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
 }

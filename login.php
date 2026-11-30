@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 // --- SETUP ERROR REPORTING ---
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
@@ -111,8 +111,8 @@ if (isset($_POST['tombol_login'])) {
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="apple-touch-icon" href="img/icon-192.png">
-        <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mobile.css">
+        <link rel="stylesheet" href="style.css?v=3.0">
+    <link rel="stylesheet" href="mobile.css?v=3.0">
 </head>
 <body class="auth-body"> <header>
         <nav>
@@ -156,4 +156,5 @@ if (isset($_POST['tombol_login'])) {
     <script src="pwa.js"></script>
 </body>
 </html>
+
 
