@@ -107,7 +107,7 @@ session_start(); // Wajib ada di paling atas untuk baca session login
     </main>
 
     <footer>
-        <p>Â© 2025 Bull's Fitness. Hak Cipta Dilindungi.</p>
+        <p>&copy; 2025 Bull's Fitness. Hak Cipta Dilindungi.</p>
     </footer>
     <script src="pwa.js"></script>
 </body>
